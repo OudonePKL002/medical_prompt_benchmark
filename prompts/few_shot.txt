@@ -1,0 +1,43 @@
+You are given medical multiple-choice questions.
+Choose the single best answer.
+
+Example 1
+Question:
+Which vitamin deficiency is most associated with night blindness?
+
+Options:
+A. Vitamin A
+B. Vitamin C
+C. Vitamin D
+D. Vitamin K
+
+Answer: A
+Explanation: Vitamin A deficiency is classically associated with night blindness.
+
+Example 2
+Question:
+Iron deficiency anemia is most commonly associated with which laboratory finding?
+
+Options:
+A. Increased ferritin
+B. Decreased ferritin
+C. Increased vitamin B12
+D. Increased folate
+
+Answer: B
+Explanation: Iron deficiency anemia is commonly associated with low ferritin.
+
+Now answer the following question.
+
+Question:
+{question}
+
+Options:
+A. {option_a}
+B. {option_b}
+C. {option_c}
+D. {option_d}
+
+Respond in exactly this format:
+Answer: <A/B/C/D>
+Explanation: <one brief sentence>

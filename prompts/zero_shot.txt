@@ -1,0 +1,17 @@
+You are given a medical multiple-choice question.
+
+Choose the single best answer from the options.
+Answer clearly and briefly.
+
+Question:
+{question}
+
+Options:
+A. {option_a}
+B. {option_b}
+C. {option_c}
+D. {option_d}
+
+Respond in exactly this format:
+Answer: <A/B/C/D>
+Explanation: <one brief sentence>

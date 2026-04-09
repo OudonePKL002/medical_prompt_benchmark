@@ -1,0 +1,13 @@
+Choose the best supported answer only. Do not guess. Do not add any extra text.
+
+Question:
+{question}
+
+Options:
+A. {option_a}
+B. {option_b}
+C. {option_c}
+D. {option_d}
+
+Reply with only one line:
+Answer: <A/B/C/D>

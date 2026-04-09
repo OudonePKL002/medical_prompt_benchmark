@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "question": "A 6-year-old African American boy is referred to the hospital by his family physician for jaundice, normocytic anemia, and severe bone pain. He has a history of several episodes of mild bone pain in the past treated with over the counter analgesics. On physical examination, the child is icteric with nonspecific pain in his hands. His hands are swollen, tender, and warm. There is no chest pain, abdominal pain, fever, or hematuria. A complete metabolic panel and complete blood count with manual differential are performed:\nTotal bilirubin\n8.4 mg/dL\nWBC\n9,800/mm3\nHemoglobin \n6.5 g/dL\nMCV 82.3 fL\nPlatelet count  465,000/mm3\nReticulocyte 7%\nPeripheral blood smear shows multiple clumps of elongated and curved cells and erythrocytes with nuclear remnant. The patient's hemoglobin electrophoresis result is pictured below. What is the most likely cause of his condition?",
+    "gold_answer": "B",
+    "gold_answer_text": "Sickle cell disease",
+    "predicted_answer": "B",
+    "correct": true,
+    "latency_sec": 6.9914,
+    "raw_output": "B",
+    "meta_info": "step1"
+  },
+  {
+    "id": 2,
+    "question": "A 28-year-old male presents with a recent onset of upsetting dreams, anxiety, and disturbing flashbacks. The patient reports that he returned from active duty in Iraq 3 months ago and was adjusting to life back at home until about 7 weeks ago when he began having intense fear of loud noises and seeing sudden flashbacks to bombing attacks he endured during his time in Iraq. He had to take a leave from his army instructor duties as he was not able to handle the familiar settings of practice shooting ranges and sudden loud explosions during battalion training. After refusing to leave his house, he was finally persuaded by his wife to visit your clinic. What is the most likely diagnosis?",
+    "gold_answer": "C",
+    "gold_answer_text": "Posttraumatic stress disorder",
+    "predicted_answer": "C",
+    "correct": true,
+    "latency_sec": 5.7376,
+    "raw_output": "Answer: C",
+    "meta_info": "step2&3"
+  },
+  {
+    "id": 3,
+    "question": "A 66-year-old woman presents with urinary incontinence, difficulty urinating, incomplete voiding, and dull pain in the suprapubic region. She reports that she has not urinated for the past 2 days and that the urine leakage occurs during both day and night and is not associated with physical exertion. The medical history is significant for arterial hypertension and poorly controlled type 2 diabetes mellitus for 8 years, and depression for 3 years. She is prescribed amlodipine, valsartan, atorvastatin, metformin, and amitriptyline. Her weight is 75 kg (165 lb) and her height is 166 cm (5 ft 40 in). Her vital signs are as follows: blood pressure, 120/80 mm Hg; heart rate, 91/min; respiratory rate, 13/min; and temperature, 36.4℃ (97.5℉). The physical examination reveals lower abdominal tenderness with a distended urinary bladder that is palpated in the suprapubic region. The neurological examination shows decreased Achilles reflexes bilaterally, and diminished fine touch and vibratory sensation. On gynecologic examination, the cervix was normally positioned, mobile, and without any visible lesions. Bulging of the posterior vaginal wall was noted. The adnexa were not palpable. An ultrasound examination showed an overdistended urinary bladder with no structural abnormalities. Which of the following is  the next step in managing this patient?",
+    "gold_answer": "B",
+    "gold_answer_text": "Bladder catheterization",
+    "predicted_answer": "B",
+    "correct": true,
+    "latency_sec": 9.0476,
+    "raw_output": "B.",
+    "meta_info": "step2&3"
+  },
+  {
+    "id": 4,
+    "question": "A 45-year-old woman presents with sudden-onset dyspnea. Her past medical history is significant for varicose veins in her lower extremities, well-controlled diabetes mellitus type 2, and a 25 pack-year smoking history. The patient currently takes metformin and pioglitazone. Family history is significant for her sister who died at the age of 35 because of a pulmonary embolism. Her temperature is 37.8°C (100.0°F), the pulse is 111/min, the respirations are 18/min, and the blood pressure is 130/60 mm Hg. On physical examination, the patient is pale and diaphoretic. Cardiac exam is significant for an S3 gallop. There is erythema and swelling over multiple varicose veins in her left leg. Ultrasound of her left leg is positive for a deep vein thrombosis. The patient is admitted, and anticoagulation is started with a vitamin K inhibitor. However, despite these interventions, she dies shortly after admission. Which of the following was the most likely etiology of this patient’s condition?",
+    "gold_answer": "C",
+    "gold_answer_text": "Protein S deficiency",
+    "predicted_answer": "A",
+    "correct": false,
+    "latency_sec": 7.5613,
+    "raw_output": "A",
+    "meta_info": "step1"
+  },
+  {
+    "id": 5,
+    "question": "A 4-week-old female newborn is brought to the physician because of increasing yellowing of her eyes and skin for 2 weeks. The mother has noticed that the girl's stools have become pale over the past week. She was breastfed since birth but her parents switched her to formula feeds recently after reading on the internet that breastfeeding could be the cause of her current symptoms. The patient was delivered vaginally at 38 weeks' gestation. Pregnancy and delivery were uncomplicated. She appears healthy. Vital signs are within normal limits. She is at the 50th percentile for length and at the 60th percentile for weight. Examination shows scleral icterus and jaundice. The liver is palpated 2 cm below the right costal margin. Cardiopulmonary examination shows no abnormalities. Neurologic examination shows no focal findings. Serum studies show:\nBilirubin\nTotal 15 mg/dL\nDirect 12.3 mg/dL\nAlkaline phosphatase 2007 U/L\nAST 53 U/L\nALT 45 U/L\nγ-glutamyl transferase 154 U/L\nBlood group A positive\nWhich of the following is the most likely diagnosis?\"",
+    "gold_answer": "B",
+    "gold_answer_text": "Biliary atresia",
+    "predicted_answer": "D",
+    "correct": false,
+    "latency_sec": 7.7023,
+    "raw_output": "D",
+    "meta_info": "step2&3"
+  },
+  {
+    "id": 6,
+    "question": "A 65-year-old man presents to his primary care physician with a neck mass. He first noticed a firm mass on the anterior aspect of his neck approximately 4 months ago. The mass is painless and has not increased in size since then. He has also noticed occasional fatigue and has gained 10 pounds in the past 4 months despite no change in his diet or exercise frequency. His past medical history is notable for gout for which he takes allopurinol. He denies any prior thyroid disorder. He runs 4 times per week and eats a balanced diet of mostly fruits and vegetables. He does not smoke and drinks a glass of wine with dinner. His family history is notable for medullary thyroid cancer in his maternal uncle. His temperature is 97.8°F (36.6°C), blood pressure is 127/72 mmHg, pulse is 87/min, and respirations are 19/min. On exam, he has a firm, symmetric, and stone-firm thyroid. A biopsy of this patient's lesion would most likely demonstrate which of the following findings?",
+    "gold_answer": "B",
+    "gold_answer_text": "Dense fibroinflammatory infiltrate",
+    "predicted_answer": "A",
+    "correct": false,
+    "latency_sec": 7.6101,
+    "raw_output": "A",
+    "meta_info": "step1"
+  },
+  {
+    "id": 7,
+    "question": "A 42-year-old woman comes to the emergency department because of a 2-day history of right upper abdominal pain and nausea. She is 163 cm (5 ft 4 in) tall and weighs 91 kg (200 lb); her BMI is 34 kg/m2. Her temperature is 38.5°C (101.3°F). Physical examination shows a distended abdomen and right upper quadrant tenderness with normal bowel sounds. Laboratory studies show:\nLeukocyte count 14,000/mm3\nSerum\nTotal bilirubin 1.1 mg/dL\nAST 32 U/L\nALT 40 U/L\nAlkaline phosphatase 68 U/L\nAbdominal ultrasonography is performed, but the results are inconclusive. Cholescintigraphy shows the intrahepatic bile ducts, hepatic ducts, common bile duct, and proximal small bowel. Which of the following is the most likely cause of this patient's symptoms?\"",
+    "gold_answer": "D",
+    "gold_answer_text": "Obstruction of the cystic duct",
+    "predicted_answer": "A",
+    "correct": false,
+    "latency_sec": 7.0877,
+    "raw_output": "A",
+    "meta_info": "step1"
+  },
+  {
+    "id": 8,
+    "question": "A 7-year-old woman presents shortly after her birthday with red scaly plaques over both ears. Her mother reports that the patient recently received a pair of fashionable silver earrings from her older sister as a birthday present. Physical examination is only significant for erythema and tenderness over the lobules of the ears bilaterally. Her vital signs show a blood pressure of 121/73 mm Hg, heart rate of 72/min, and a respiratory rate of 21/min. Her medical history is non-significant. Of the following options, which is the mechanism of this reaction?",
+    "gold_answer": "C",
+    "gold_answer_text": "Type IV–cell-mediated (delayed) hypersensitivity reaction",
+    "predicted_answer": "C",
+    "correct": true,
+    "latency_sec": 6.185,
+    "raw_output": "C",
+    "meta_info": "step2&3"
+  },
+  {
+    "id": 9,
+    "question": "A 28-year-old woman presents to her primary care physician for evaluation of amenorrhea. Her last period occurred 4 months ago but she has not had sex in the last year and home pregnancy tests have come back negative. She first started having periods at age 13 and her periods have been unremarkable up until they stopped 4 months ago. Her past medical history is significant for radius and ulnar forearm fractures that she sustained in a car crash 3 months ago. She didn't see the car coming and has had increasing difficulty noticing objects in her peripheral vision. She also notes having recurrent headaches 5 months ago. Otherwise she has been healthy with no previous pregnancies. Physical exam reveals galactorrhea and temporal field visual defects. Which of the following mechanisms is most likely responsible for this patient's amenorrhea?",
+    "gold_answer": "A",
+    "gold_answer_text": "Inhibition of gonadotropin-releasing hormone release",
+    "predicted_answer": "A",
+    "correct": true,
+    "latency_sec": 6.6722,
+    "raw_output": "A",
+    "meta_info": "step1"
+  },
+  {
+    "id": 10,
+    "question": "A 44-year-old African-American woman comes to the physician for a routine examination. She is concerned about cancer because her uncle died of metastatic melanoma 1 year ago. She has no history of serious illness and does not take any medication. She has been working in a law firm for the past 20 years and travels to the Carribean regularly with her husband. Examination of her skin shows no abnormal moles or warts. This woman is at greatest risk of which of the following types of melanoma?",
+    "gold_answer": "C",
+    "gold_answer_text": "Acral lentiginous",
+    "predicted_answer": "C",
+    "correct": true,
+    "latency_sec": 5.2428,
+    "raw_output": "C",
+    "meta_info": "step1"
+  }
+]

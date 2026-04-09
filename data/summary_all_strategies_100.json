@@ -1,0 +1,42 @@
+[
+  {
+    "strategy": "zero_shot",
+    "total_samples": 100,
+    "valid_answers": 100,
+    "correct_answers": 57,
+    "accuracy": 0.57,
+    "format_error_rate": 0.0,
+    "avg_latency_sec": 6.3455,
+    "output_path": "data/results_zero_shot_100.json"
+  },
+  {
+    "strategy": "structured",
+    "total_samples": 100,
+    "valid_answers": 100,
+    "correct_answers": 51,
+    "accuracy": 0.51,
+    "format_error_rate": 0.0,
+    "avg_latency_sec": 6.0892,
+    "output_path": "data/results_structured_100.json"
+  },
+  {
+    "strategy": "few_shot",
+    "total_samples": 100,
+    "valid_answers": 100,
+    "correct_answers": 59,
+    "accuracy": 0.59,
+    "format_error_rate": 0.0,
+    "avg_latency_sec": 6.7878,
+    "output_path": "data/results_few_shot_100.json"
+  },
+  {
+    "strategy": "safety",
+    "total_samples": 100,
+    "valid_answers": 100,
+    "correct_answers": 51,
+    "accuracy": 0.51,
+    "format_error_rate": 0.0,
+    "avg_latency_sec": 6.3101,
+    "output_path": "data/results_safety_100.json"
+  }
+]
